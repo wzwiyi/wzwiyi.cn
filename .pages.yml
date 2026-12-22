@@ -1,0 +1,270 @@
+media:
+  input: assets/img
+  output: /assets/img
+
+content:
+  - name: settings
+    label: Site settings
+    type: file
+    path: data/settings.json
+    fields:
+      - name: siteName
+        label: Site name
+        type: string
+        required: true
+      - name: siteTitle
+        label: Page title (SEO)
+        type: string
+      - name: siteDescription
+        label: Meta description (SEO)
+        type: text
+      - name: email
+        label: Inquiry email
+        type: string
+      - name: phone
+        label: Phone
+        type: string
+      - name: whatsapp
+        label: WhatsApp number (digits only)
+        type: string
+      - name: address
+        label: Factory address
+        type: text
+      - name: hours
+        label: Business hours
+        type: string
+      - name: footerText
+        label: Footer description
+        type: text
+      - name: social
+        label: Social media links
+        type: object
+        fields:
+          - name: facebook
+            label: Facebook page URL
+            type: string
+          - name: linkedin
+            label: LinkedIn company URL
+            type: string
+          - name: youtube
+            label: YouTube channel URL
+            type: string
+      - name: trialMode
+        label: Trial mode (noindex, not shown in Google)
+        type: boolean
+      - name: hero
+        label: Homepage hero
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small label
+            type: string
+          - name: title
+            label: Main headline
+            type: string
+          - name: highlight
+            label: Headline highlight (blue)
+            type: string
+          - name: lead
+            label: Intro paragraph
+            type: text
+          - name: image
+            label: Hero image
+            type: image
+          - name: note1
+            label: Trust note 1
+            type: string
+          - name: note2
+            label: Trust note 2
+            type: string
+          - name: note3
+            label: Trust note 3
+            type: string
+          - name: float1Title
+            label: Floating badge 1 title
+            type: string
+          - name: float1Text
+            label: Floating badge 1 text
+            type: string
+          - name: float2Title
+            label: Floating badge 2 title
+            type: string
+          - name: float2Text
+            label: Floating badge 2 text
+            type: string
+      - name: stats
+        label: Numbers strip
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: Number
+            type: string
+          - name: label
+            label: Caption
+            type: string
+      - name: cta
+        label: Bottom call to action
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: text
+            label: Text
+            type: text
+          - name: button
+            label: Button text
+            type: string
+      - name: about
+        label: About page text
+        type: object
+        fields:
+          - name: title
+            label: Page title
+            type: string
+          - name: lead
+            label: Intro
+            type: text
+          - name: story1
+            label: Story paragraph 1
+            type: text
+          - name: story2
+            label: Story paragraph 2
+            type: text
+      - name: advantages
+        label: Advantages (homepage + about)
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: steps
+        label: Order process steps
+        type: object
+        list: true
+        fields:
+          - name: step
+            label: Step label (e.g. STEP 01)
+            type: string
+          - name: title
+            label: Title
+            type: string
+          - name: text
+            label: Text
+            type: text
+      - name: certifications
+        label: Certifications
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Name (CE, RoHS...)
+            type: string
+          - name: text
+            label: Description
+            type: text
+
+  - name: products
+    label: Products
+    type: file
+    path: data/products.json
+    list: true
+    view:
+      fields: [model, title, category]
+      default: { sort: order, order: asc }
+    fields:
+      - name: slug
+        label: URL slug
+        type: string
+        required: true
+      - name: model
+        label: Model code
+        type: string
+        required: true
+      - name: title
+        label: Product title
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: select
+        options:
+          values:
+            - hand-dryer
+            - hair-dryer
+            - soap-dispenser
+            - air-freshener-dispenser
+            - faucet
+      - name: image
+        label: Product image
+        type: image
+      - name: summary
+        label: Short spec line
+        type: text
+      - name: featured
+        label: Featured on homepage
+        type: boolean
+      - name: order
+        label: Sort order
+        type: number
+      - name: specs
+        label: Specification table
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Item
+            type: string
+          - name: value
+            label: Value
+            type: string
+
+  - name: posts
+    label: Blog posts
+    type: collection
+    path: content/posts
+    filename: "{slug}.md"
+    view:
+      fields: [title, date, category]
+      default: { sort: date, order: desc }
+    fields:
+      - name: slug
+        label: URL slug
+        type: string
+        required: true
+      - name: title
+        label: Article title
+        type: string
+        required: true
+      - name: date
+        label: Publish date
+        type: date
+      - name: category
+        label: Category
+        type: select
+        options:
+          values:
+            - Hand Dryers
+            - Hair Dryers
+            - Soap Dispensers
+            - Air Fresheners
+            - Sensor Faucets
+            - Engineering
+            - Hotel Projects
+      - name: description
+        label: Short description
+        type: text
+      - name: cover
+        label: Cover image
+        type: image
+      - name: draft
+        label: Draft (hide from site)
+        type: boolean
+      - name: body
+        label: Article body (Markdown)
+        type: rich-text

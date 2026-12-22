@@ -1,0 +1,118 @@
+{
+  "siteName": "Wiyi Sanitary Ware",
+  "siteTitle": "Commercial Hand Dryer Manufacturer & Washroom Equipment Supplier | Wiyi Sanitary Ware",
+  "siteDescription": "OEM/ODM manufacturer of commercial hand dryers, hotel hair dryers, soap dispensers, air fresheners and sensor faucets. Factory direct, CE & RoHS certified, 50+ countries since 2014.",
+  "email": "info@wzwiyi.cn",
+  "phone": "+86 153 8406 7512",
+  "whatsapp": "8615384067512",
+  "address": "No. 69 Tongyun Road, Gouzhuang, Yuhang District, Hangzhou, Zhejiang, China",
+  "hours": "Mon–Fri 9:00–18:00 · Sat 9:00–16:00 (GMT+8)",
+  "trialMode": true,
+  "footerText": "Hangzhou Wiyi Sanitary Ware Co., Ltd. — OEM/ODM manufacturer of commercial hand dryers, hair dryers, soap dispensers, air fresheners and sensor faucets since 2014.",
+  "social": {
+    "facebook": "https://www.facebook.com/wzwiyi",
+    "linkedin": "https://www.linkedin.com/in/handdryer",
+    "youtube": "https://www.youtube.com/@HangzhouWiyiSanitaryWareCoLtd"
+  },
+  "hero": {
+    "eyebrow": "OEM / ODM Manufacturer · Hangzhou, China · Since 2014",
+    "title": "Hand dryers & washroom equipment, ",
+    "highlight": "manufactured to your spec.",
+    "lead": "Wiyi Sanitary Ware makes commercial hand dryers, hotel hair dryers, soap dispensers, air fresheners and sensor faucets for distributors, hotel groups and project buyers in 50+ countries.",
+    "image": "/assets/img/site/hero-dryer.jpg",
+    "note1": "Reply within 1 business day",
+    "note2": "Factory-direct pricing",
+    "note3": "CE & RoHS certified",
+    "float1Title": "OEM / ODM",
+    "float1Text": "Logo · colour · plug · pack",
+    "float2Title": "Factory-direct",
+    "float2Text": "No trading-company margin"
+  },
+  "stats": [
+    {
+      "value": "12+",
+      "label": "Years manufacturing"
+    },
+    {
+      "value": "7,000m²",
+      "label": "Factory in Hangzhou"
+    },
+    {
+      "value": "50+",
+      "label": "Export countries"
+    },
+    {
+      "value": "160+",
+      "label": "Product models"
+    }
+  ],
+  "cta": {
+    "title": "Have a product list, drawing or sample?",
+    "text": "Send it over — we reply with pricing, lead time and carton details within one business day.",
+    "button": "Send an Inquiry"
+  },
+  "advantages": [
+    {
+      "title": "Quality",
+      "text": "CE, RoHS and ISO 9001 compliance. Every unit is function-tested before it leaves our Hangzhou line."
+    },
+    {
+      "title": "OEM / ODM",
+      "text": "Your logo, colour, voltage, plug and retail packaging — developed and produced under one roof."
+    },
+    {
+      "title": "Safety",
+      "text": "Insulated housings, overheat protection and stable thermostats. Built for continuous public use."
+    },
+    {
+      "title": "Warranty",
+      "text": "A clear written warranty and spare-parts support, with a team that answers after the container sails."
+    }
+  ],
+  "steps": [
+    {
+      "step": "STEP 01",
+      "title": "Inquiry & specification",
+      "text": "Tell us the models, quantity and market. We confirm voltage, plug, finish and packaging, then send a quotation with lead time."
+    },
+    {
+      "step": "STEP 02",
+      "title": "Sample & confirmation",
+      "text": "Samples are built to your spec — logo, colour and retail box included — and shipped for your approval before production."
+    },
+    {
+      "step": "STEP 03",
+      "title": "Production & quality control",
+      "text": "Your order is assembled on our own lines and function-tested before packing. Photos of the finished goods are sent before shipment."
+    },
+    {
+      "step": "STEP 04",
+      "title": "Shipment & after-sales",
+      "text": "We hand over export documents, loading details and spare-parts support, and stay reachable long after the container has sailed."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "CE",
+      "text": "European conformity for health, safety and environmental requirements"
+    },
+    {
+      "name": "RoHS",
+      "text": "Restriction of hazardous substances in electrical equipment"
+    },
+    {
+      "name": "ISO 9001",
+      "text": "Quality management system for consistent production"
+    },
+    {
+      "name": "SGS",
+      "text": "Third-party tested models, reports available on request"
+    }
+  ],
+  "about": {
+    "title": "A washroom equipment factory, not a trading company.",
+    "lead": "Founded in 2014 in Yuhang, Hangzhou, Wiyi Sanitary Ware designs and manufactures commercial hand dryers, hotel hair dryers, soap dispensers, air fresheners and sensor faucets for buyers in more than 50 countries.",
+    "story1": "Wiyi began in 2014 as a small manufacturing workshop with a simple idea: build reliable washroom equipment and sell it at honest factory prices. Over the past decade we have grown into a trusted exporter serving clients across Europe, the Middle East and South America.",
+    "story2": "Today our products are installed in thousands of hotels, office buildings, hospitals, restaurants and public facilities worldwide. We still run the business the same way — with integrity, consistent quality and genuine care for our customers’ success."
+  }
+}

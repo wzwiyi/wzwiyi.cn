@@ -1,0 +1,9 @@
+# Generated output — rebuilt by build.py on every push
+# Leading slash anchors the rule to the repo root, so assets/img/site/
+# (which holds the logo) is NOT swallowed by the same pattern.
+/site/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp

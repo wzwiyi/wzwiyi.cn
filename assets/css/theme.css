@@ -1,0 +1,33 @@
+/* ==========================================================================
+   Brand colour themes.
+   Switch by setting data-theme on <html> (or body). Default = navy.
+   --brand-rgb-v must be the RGB triplet of --brand so rgba() tints work.
+   ========================================================================== */
+
+/* ---------- A. Deep navy (default) ---------- */
+:root,
+[data-theme="navy"] {
+  --brand: #1e4b8f;
+  --brand-d: #163a70;
+  --brand-t: #eaf0f9;
+  --brand-line: #b9cbe6;
+  --brand-rgb-v: 30, 75, 143;
+}
+
+/* ---------- B. Deep green ---------- */
+[data-theme="green"] {
+  --brand: #1f6b4a;
+  --brand-d: #165239;
+  --brand-t: #e9f4ef;
+  --brand-line: #b2d6c6;
+  --brand-rgb-v: 31, 107, 74;
+}
+
+/* ---------- C. Teal / petrol ---------- */
+[data-theme="teal"] {
+  --brand: #145e63;
+  --brand-d: #0e4a4e;
+  --brand-t: #e7f2f3;
+  --brand-line: #a9cfd2;
+  --brand-rgb-v: 20, 94, 99;
+}
