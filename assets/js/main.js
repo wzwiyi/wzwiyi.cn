@@ -163,25 +163,30 @@
       e.preventDefault();
       var status = form.querySelector('.tpl-form-status, .form-status');
       var endpoint = form.getAttribute('action') || '';
-      var keyInput = form.querySelector('input[name="access_key"]');
-      var hasKey = !keyInput || (keyInput.value && keyInput.value.indexOf('YOUR_') === -1);
-      // Until an endpoint (Web3Forms / Formspree / your own API) is connected, show a demo confirmation.
-      if (!endpoint || !hasKey) {
+      if (!endpoint || endpoint.indexOf('YOUR_') !== -1) {
         status.textContent =
           'Demo mode: this form is ready to submit. Connect a form endpoint in contact.html (see README) to receive inquiries by email.';
         status.classList.add('show');
         return;
       }
+      var btn = form.querySelector('button[type="submit"]');
+      if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
       fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-        .then(function (r) {
-          if (!r.ok) throw new Error('bad status');
+        .then(function (r) { return r.json().then(function (data) {
+          if (!r.ok || (data.success !== undefined && String(data.success) !== 'true')) {
+            throw new Error(data.message || 'bad status');
+          }
           status.textContent = 'Thank you — your inquiry has been sent. Our team replies within one business day.';
           status.classList.add('show');
           form.reset();
-        })
+        }); })
         .catch(function () {
-          status.textContent = 'Something went wrong. Please email info@wzwiyi.cn or message us on WhatsApp.';
+          var contact = form.getAttribute('data-email') || 'info@wzwiyi.cn';
+          status.textContent = 'Something went wrong. Please email ' + contact + ' or message us on WhatsApp.';
           status.classList.add('show');
+        })
+        .finally(function () {
+          if (btn) { btn.disabled = false; btn.textContent = 'Send Inquiry'; }
         });
     });
   }
