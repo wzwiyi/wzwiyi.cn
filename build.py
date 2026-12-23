@@ -476,6 +476,8 @@ def build_about():
 
 def build_contact():
     opts = ''.join(f'<option value="{CAT_NAMES[c]}">{CAT_NAMES[c]}</option>' for c in CAT_ORDER)
+    inquiry_email = E(settings.get('email', 'info@wzwiyi.cn'))
+    form_action = f'https://formsubmit.co/ajax/{inquiry_email}'
     body = f'''{page_hero('Contact us', 'Tell us what you need — we reply within one business day.',
   'Send a product list, a drawing, or simply the model numbers. We will come back with pricing, lead time and packing details.',
   [('Home', '/index.html'), ('Contact Us', None)])}
@@ -494,9 +496,11 @@ def build_contact():
 <div class="tpl-form-card" id="inquiry">
 <h2>Request a quotation</h2>
 <p>Fields marked * are required.</p>
-<form class="form" action="https://api.web3forms.com/submit" method="POST" data-inquiry-form>
-<input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE"><input type="hidden" name="subject" value="New website inquiry from wzwiyi.cn">
-<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<form class="form" action="{form_action}" method="POST" data-inquiry-form data-email="{inquiry_email}">
+<input type="hidden" name="_subject" value="New website inquiry from wzwiyi.cn">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
 <div class="field"><label for="name">Full name <i>*</i></label><input id="name" name="name" type="text" required autocomplete="name" placeholder="Your name"></div>
 <div class="field"><label for="company">Company</label><input id="company" name="company" type="text" autocomplete="organization" placeholder="Company name"></div>
 <div class="field"><label for="email">Email <i>*</i></label><input id="email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"></div>
