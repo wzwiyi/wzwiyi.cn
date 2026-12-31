@@ -1,8 +1,8 @@
 ---
-title: "Hand Dryer Noise vs Speed: Why 90 m/s Is Not Always Better"
+title: "Balancing Drying Speed and Acoustic Comfort in Shared Washrooms"
 date: 2026-09-04
-category: Engineering
-description: "Practical buyer guide from the Wiyi factory team."
+category: Washroom Engineering
+description: "Why the fastest hand dryer is not always the right fit for hotels, lounges and quiet office restrooms."
 cover: /assets/img/products/f-826-hand-dryer.jpg
 draft: false
 ---

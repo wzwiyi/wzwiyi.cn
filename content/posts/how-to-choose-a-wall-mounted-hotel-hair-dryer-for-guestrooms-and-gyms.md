@@ -1,8 +1,8 @@
 ---
-title: "How to Choose a Wall-Mounted Hotel Hair Dryer for Guestrooms and Gyms"
+title: "Guestroom Hair Dryers: A Specification Checklist for Hospitality Projects"
 date: 2026-09-08
-category: Hair Dryers
-description: "Practical buyer guide from the Wiyi factory team."
+category: Hospitality Fixtures
+description: "Mounting, wattage, cord management and durability points for hotel and gym washroom fit-outs."
 cover: /assets/img/products/h-709b-hair-dryer.jpg
 draft: false
 ---

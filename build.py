@@ -98,7 +98,7 @@ def header(active=''):
         for c in CAT_ORDER if any(p['category'] == c for p in products))
     return f'''<header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="/index.html" aria-label="Wiyi Sanitary Ware — Home"><img src="/assets/img/site/logo-dark.png" alt="Wiyi Sanitary Ware" width="166" height="40"></a>
+    <a class="brand" href="/index.html" aria-label="Wiyi Washroom Solutions — Home"><img src="/assets/img/site/logo-dark.png" alt="Wiyi Washroom Solutions" width="166" height="40"></a>
     <nav class="nav" aria-label="Main navigation">
       <a href="/index.html"{cls('home')}>Home</a>
       <div class="nav-item has-menu">
@@ -107,7 +107,7 @@ def header(active=''):
         </a>
         <div class="menu">
 {menu}
-          <a href="/products.html" class="menu-all"><span>View all products</span><em>{len(products)}</em></a>
+          <a href="/products.html" class="menu-all"><span>View full range</span><em>{len(products)}</em></a>
         </div>
       </div>
       <a href="/about.html"{cls('about')}>About Us</a>
@@ -226,7 +226,7 @@ def banner(text, btn1=('REQUEST A QUOTE', '/contact.html'), btn2=('CHAT ON WHATS
         b += f'<a class="tpl-outline" href="{E(btn2[1])}" target="_blank" rel="noopener">{E(btn2[0])}</a>'
     return f'''<section class="tpl-banner"><div class="container"><p>{E(text)}</p><div class="tpl-banner-btns">{b}</div></div></section>'''
 
-def request_bar(text='Please leave your request !', btn='MESSAGE'):
+def request_bar(text='Have a fixture list to quote?', btn='SEND SPEC'):
     return f'''<section class="tpl-request"><div class="container"><span>{E(text)}</span><a class="tpl-dark-btn" href="/contact.html">{E(btn)}</a></div></section>'''
 
 def adv_block():
@@ -239,7 +239,7 @@ def adv_block():
         f'<div class="tpl-svc"><span class="tpl-svc-ico">{CHECK}</span><div><h4>{E(i.get("title"))}</h4><p>{E(i.get("text"))}</p></div></div>'
         for i in items)
     return f'''<section class="tpl-adv"><div class="tpl-adv-left"><div class="tpl-adv-grid">{services_html}</div></div>
-<div class="tpl-adv-accent"><div><h3>Our washroom equipment is simply the best.</h3><a class="tpl-dark-btn" href="/about.html">MORE ABOUT WIYI</a></div></div></section>'''
+<div class="tpl-adv-accent"><div><h3>Fixtures specified for real-world restrooms.</h3><a class="tpl-dark-btn" href="/about.html">OUR APPROACH</a></div></div></section>'''
 
 def product_card(p):
     href = '/products/' + E(p['slug']) + '/'
@@ -265,9 +265,9 @@ def build_home():
              'commercial-infrared-sensor-faucet-touchless-automatic-basin-tap-chrome-brass-ceramic-cartridge.jpg']
     strip_html = ''.join(f'<a class="tpl-strip-item" href="/products.html"><img src="/assets/img/products/{E(n)}" alt="Wiyi product" loading="lazy" width="640" height="640"></a>' for n in strip)
     icons = [
-        ('Commercial Washrooms', 'High-speed hand dryers and touchless dispensers specified for hotels, offices, hospitals and public facilities.'),
-        ('OEM / ODM Projects', 'From a single sample to a full container — voltage, plug, finish, logo and carton built to your market.'),
-        ('And More', 'Hair dryers, sensor faucets and air fresheners round out a single-source washroom product range.'),
+        ('Restroom Fit-Outs', 'Touchless hand drying, soap dispensing and faucets matched to hotel, office and public-facility specs.'),
+        ('Specification Support', 'Drawings, voltage, finish and mounting options lined up with your project schedule — sample to container.'),
+        ('One-Source Range', 'Hair dryers, air fresheners and sensor faucets that complete a consistent washroom package.'),
     ]
     icon_svg = ['<circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/>',
                 '<rect x="4" y="7" width="16" height="10" rx="2"/><path d="M9 7V5h6v2"/>',
@@ -280,32 +280,32 @@ def build_home():
 <div class="tpl-hero-bg"></div>
 <div class="container tpl-hero-inner">
 <div class="tpl-hero-copy">
-<h1>BEST PARTNER OF OEM/ODM</h1>
-<p>JOIN OUR BUSINESS AND BECOME OUR BEST PARTNER</p>
-<a class="tpl-outline" href="/products.html">Read more <span>&rsaquo;</span></a>
+<h1>WASHROOM FIXTURES FOR EVERY PROJECT</h1>
+<p>TOUCHLESS, SPECIFICATION-READY RESTROOM EQUIPMENT</p>
+<a class="tpl-outline" href="/products.html">Explore the range <span>&rsaquo;</span></a>
 </div>
 </div>
 <div class="tpl-hero-dots"><i class="on"></i><i></i><i></i></div>
-<a class="tpl-online" href="{wa_link()}" target="_blank" rel="noopener">Online Service</a>
+<a class="tpl-online" href="{wa_link()}" target="_blank" rel="noopener">Ask Our Team</a>
 </section>
 
-<section class="tpl-intro"><div class="container"><p>Hangzhou Wiyi Sanitary Ware is dedicated to bringing you commercial washroom equipment built with quality materials, distinctive designs and dependable service — direct from our own factory since 2014.</p></div></section>
+<section class="tpl-intro"><div class="container"><p>From a single guestroom to a full public restroom, Wiyi supplies touchless washroom fixtures with practical specification support — helping distributors, hotel groups and facility teams choose equipment that holds up in daily use.</p></div></section>
 
 <section class="tpl-products"><button class="tpl-arrow tpl-arrow-l" type="button" aria-label="Previous products">&lsaquo;</button>
 <div class="tpl-strip" data-tpl-strip>{strip_html}</div>
 <button class="tpl-arrow tpl-arrow-r" type="button" aria-label="Next products">&rsaquo;</button>
-<div class="tpl-products-btn"><a class="tpl-outline" href="/products.html">LEARN MORE ABOUT WIYI</a></div></section>
+<div class="tpl-products-btn"><a class="tpl-outline" href="/products.html">VIEW THE FULL RANGE</a></div></section>
 
 {adv_block()}
 
-{banner('From a single sample to a full container — we build washroom products to your market.')}
+{banner('Share your fixture schedule — we return model options, specification and lead time within one business day.')}
 
 <section class="tpl-cols"><div class="container"><div class="tpl-cols-grid">{icons_html}</div></div></section>
 
 <section class="tpl-showcase"><div class="container"><div class="tpl-show-grid">{showcase_html}</div></div></section>
 
 {request_bar()}'''
-    write('index.html', page(settings.get('siteTitle', 'Wiyi Sanitary Ware'), body, 'home', canonical=BASE + '/'))
+    write('index.html', page(settings.get('siteTitle', 'Wiyi Washroom Solutions'), body, 'home', canonical=BASE + '/'))
 
 # --------------------------------------------------------------------------
 # Products
@@ -324,23 +324,23 @@ def build_products():
 <span class="tpl-cat-img"><img src="{E(ps[0]['image'])}" alt="{E(CAT_NAMES[c])}" loading="lazy" width="640" height="640"></span>
 <strong>{E(CAT_NAMES[c])}</strong><em>{len(ps)} models</em></a>'''
 
-    body = f'''{page_hero('Products', f'{len(products)} models across five washroom product lines',
-  'Pick a category, find the model you need and request a quotation — or send us your own specification for an OEM/ODM version.',
-  [('Home', '/index.html'), ('Products', None)])}
+    body = f'''{page_hero('Washroom Fixtures', f'{len(products)} restroom models across five fixture lines',
+  'Browse by fixture type to find a model for your fit-out, or send us your project specification for a tailored recommendation.',
+  [('Home', '/index.html'), ('Washroom Fixtures', None)])}
 
 <section class="tpl-cat-strip"><div class="container"><div class="tpl-cat-row">{tiles}</div></div></section>
 
 <section class="tpl-product-section"><div class="container">
-{sec_head('Full Range', 'All products', 'Every model below is produced on our own lines and can be adapted to your voltage, plug, finish and packaging.')}
-<div class="tpl-filter" role="group" aria-label="Filter products by category">{chips}<span class="filter-count" data-product-count></span></div>
+{sec_head('Fixture Range', 'Every restroom model', 'Each fixture can be matched to your voltage, plug, finish and mounting requirements — ask for the full datasheet on any model.')}
+<div class="tpl-filter" role="group" aria-label="Filter fixtures by category">{chips}<span class="filter-count" data-product-count></span></div>
 <div class="tpl-product-grid" data-product-grid>{''.join(product_card(p) for p in products)}</div>
 <div class="tpl-load-more"><button type="button" data-load-more>Load more</button></div>
 </div></section>
 
-{banner('Send us your product list and we will reply with pricing, lead time and packing details within one business day.')}
+{banner('Send your fixture schedule and we will reply with model options, lead time and packing details within one business day.')}
 
 {request_bar()}'''
-    write('products.html', page('Products — Hand Dryers, Hair Dryers, Soap Dispensers & Sensor Faucets | Wiyi Sanitary Ware',
+    write('products.html', page('Washroom Fixtures — Touchless Hand Dryers, Dispensers & Sensor Faucets | Wiyi',
       body, 'products', bg='bg-products', canonical=BASE + '/products.html'))
 
     for p in products:
@@ -371,10 +371,10 @@ def build_products():
 <div class="tpl-strip" data-tpl-strip>{rel_html}</div>
 </div></section>
 
-{banner('Need this model in your own voltage, finish or packaging? We manufacture to your specification.')}
+{banner('Need this fixture matched to your voltage, finish or mounting drawing? Send us the project specification.')}
 
 {request_bar()}'''
-        write(f'products/{p["slug"]}/index.html', page(p['title'] + ' | Wiyi Sanitary Ware',
+        write(f'products/{p["slug"]}/index.html', page(p['title'] + ' | Wiyi Washroom Solutions',
           body2, 'products', bg='bg-product', canonical=BASE + f'/products/{p["slug"]}/'))
 
 # --------------------------------------------------------------------------
@@ -391,24 +391,24 @@ def build_blog():
 <p class="tpl-post-excerpt">{E(p.get('description'))}</p></div>
 <span class="tpl-post-cta"><span class="tpl-btn-line">Read {ARROW}</span></span>
 </a>'''
-    body = f'''{page_hero('Blog', 'Buyer guides for commercial washroom equipment',
-  'Short, practical articles for distributors, hotel groups and project buyers — written by the people who build the products.',
-  [('Home', '/index.html'), ('Blog', None)])}
+    body = f'''{page_hero('Insights', 'Practical guides to specifying commercial washrooms',
+  'Short, useful articles for facility managers, hospitality buyers and contractors — on hygiene, touchless fixtures and restroom planning.',
+  [('Home', '/index.html'), ('Insights', None)])}
 
 <section class="tpl-post-list"><div class="container">
-{sec_head('Latest Articles', 'What buyers ask us', 'Engineering notes, sourcing checklists and specification advice from the factory floor.')}
+{sec_head('Latest Articles', 'Notes from the washroom floor', 'Selection checklists, maintenance tips and specification advice for real projects.')}
 {rows}
 </div></section>
 
-{banner('Looking for a written recommendation for your project? Send us the specification and our engineers will reply.')}
+{banner('Need a written fixture recommendation for your project? Send the layout and our team will reply.')}
 
 {request_bar()}'''
-    write('blog.html', page('Blog — Buyer Guides for Commercial Washroom Equipment | Wiyi Sanitary Ware',
+    write('blog.html', page('Insights — Commercial Washroom Planning & Fixture Guides | Wiyi',
       body, 'blog', bg='bg-blog', canonical=BASE + '/blog.html'))
 
     for p in posts:
-        body2 = f'''{page_hero(p.get('category', 'Blog'), p.get('title', ''),
-  p.get('description', ''), [('Home', '/index.html'), ('Blog', '/blog.html'), (p.get('date', ''), None)])}
+        body2 = f'''{page_hero(p.get('category', 'Insights'), p.get('title', ''),
+  p.get('description', ''), [('Home', '/index.html'), ('Insights', '/blog.html'), (p.get('date', ''), None)])}
 
 <section class="tpl-article"><div class="container"><div class="tpl-article-inner">
 <div class="prose">{md(p.get('body',''))}</div>
@@ -416,7 +416,7 @@ def build_blog():
 </div></div></section>
 
 {request_bar()}'''
-        write(f'blog/{p["slug"]}/index.html', page(p.get('title','') + ' | Wiyi Sanitary Ware',
+        write(f'blog/{p["slug"]}/index.html', page(p.get('title','') + ' | Wiyi Washroom Solutions',
           body2, 'blog', bg='bg-blog', canonical=BASE + f'/blog/{p["slug"]}/'))
 
 # --------------------------------------------------------------------------
@@ -436,17 +436,17 @@ def build_about():
         f'<div class="tpl-cert"><strong>{E(c.get("name"))}</strong><span>{E(c.get("text"))}</span></div>'
         for c in certs)
 
-    body = f'''{page_hero('About us', a.get('title', ''),
+    body = f'''{page_hero('About Wiyi', a.get('title', ''),
   a.get('lead', ''), [('Home', '/index.html'), ('About Us', None)])}
 
 <section class="tpl-about"><div class="container"><div class="tpl-about-grid">
-<figure class="tpl-about-media"><img src="/assets/img/bg/about-facility.jpg" alt="Sensor faucets in a commercial washroom" loading="lazy" width="1600" height="900"><figcaption>Installed in hotels, offices and public facilities</figcaption></figure>
+<figure class="tpl-about-media"><img src="/assets/img/bg/about-facility.jpg" alt="Touchless fixtures in a commercial washroom" loading="lazy" width="1600" height="900"><figcaption>Specified for hotels, offices and public facilities</figcaption></figure>
 <div class="tpl-about-copy">
 <span class="tpl-kicker" style="color:var(--brand);border-color:var(--brand-line);background:var(--brand-t)">Our story</span>
-<h2>From a small workshop in Hangzhou to 50+ export markets</h2>
+<h2>From a Hangzhou workshop to restroom projects in 50+ markets</h2>
 <p>{E(a.get('story1'))}</p>
 <p>{E(a.get('story2'))}</p>
-<div class="tpl-detail-actions"><a class="tpl-btn-solid" href="/products.html">See what we make {ARROW}</a></div>
+<div class="tpl-detail-actions"><a class="tpl-btn-solid" href="/products.html">Explore the range {ARROW}</a></div>
 </div>
 </div></div></section>
 
@@ -455,19 +455,19 @@ def build_about():
 {adv_block()}
 
 <section class="tpl-steps"><div class="container">
-{sec_head('How we work', 'From first inquiry to loaded container')}
+{sec_head('How we work', 'From fixture schedule to delivery')}
 <div class="tpl-step-grid">{step_html}</div>
 </div></section>
 
 <section class="tpl-certs"><div class="container">
-{sec_head('Certifications', 'Certified to the standards your market requires')}
+{sec_head('Certifications', 'Documented to the standards your market requires')}
 <div class="tpl-cert-grid">{cert_html}</div>
 </div></section>
 
-{banner('We manufacture on our own lines — ask us for a sample, a drawing or a full quotation.')}
+{banner('Ask us for a sample, a mounting drawing or a project quotation for your washroom fit-out.')}
 
 {request_bar()}'''
-    write('about.html', page('About Us — Washroom Equipment Manufacturer in Hangzhou | Wiyi Sanitary Ware',
+    write('about.html', page('About Us — Commercial Washroom Fixture Supply from Hangzhou | Wiyi',
       body, 'about', bg='bg-about', canonical=BASE + '/about.html'))
 
 # --------------------------------------------------------------------------
@@ -478,26 +478,26 @@ def build_contact():
     opts = ''.join(f'<option value="{CAT_NAMES[c]}">{CAT_NAMES[c]}</option>' for c in CAT_ORDER)
     inquiry_email = E(settings.get('email', 'info@wzwiyi.cn'))
     form_action = f'https://formsubmit.co/ajax/{inquiry_email}'
-    body = f'''{page_hero('Contact us', 'Tell us what you need — we reply within one business day.',
-  'Send a product list, a drawing, or simply the model numbers. We will come back with pricing, lead time and packing details.',
+    body = f'''{page_hero('Contact us', 'Share your washroom project — we reply within one business day.',
+  'Send a fixture schedule, a mounting drawing, or simply the model numbers. We will come back with options, lead time and packing details.',
   [('Home', '/index.html'), ('Contact Us', None)])}
 
 <section class="tpl-contact"><div class="container"><div class="tpl-contact-grid">
 <div class="tpl-contact-info">
-<span class="tpl-kicker">Direct contact</span>
-<h2>Talk to the factory directly</h2>
-<p>No call centre, no reseller — your message reaches our export team in Hangzhou.</p>
+<span class="tpl-kicker">Project desk</span>
+<h2>Talk to our specification team</h2>
+<p>One point of contact in Hangzhou for model selection, drawings and export supply — no call centre, no reseller.</p>
 <div class="tpl-contact-list">
 <div class="tpl-contact-row"><small>Email</small><a href="mailto:{E(settings.get('email'))}">{E(settings.get('email'))}</a></div>
 <div class="tpl-contact-row"><small>Phone / WhatsApp</small><a href="{wa_link()}" target="_blank" rel="noopener">{E(settings.get('phone'))}</a><span>{E(settings.get('hours'))}</span></div>
-<div class="tpl-contact-row"><small>Factory address</small><strong>{E(settings.get('address'))}</strong></div>
+<div class="tpl-contact-row"><small>Address</small><strong>{E(settings.get('address'))}</strong></div>
 </div>
 </div>
 <div class="tpl-form-card" id="inquiry">
-<h2>Request a quotation</h2>
+<h2>Send your specification</h2>
 <p>Fields marked * are required.</p>
 <form class="form" action="{form_action}" method="POST" data-inquiry-form data-email="{inquiry_email}">
-<input type="hidden" name="_subject" value="New website inquiry from wzwiyi.cn">
+<input type="hidden" name="_subject" value="New washroom project inquiry from wzwiyi.cn">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
 <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
@@ -506,16 +506,16 @@ def build_contact():
 <div class="field"><label for="email">Email <i>*</i></label><input id="email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"></div>
 <div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 000 0000"></div>
 <div class="field"><label for="country">Country / market <i>*</i></label><input id="country" name="country" type="text" required autocomplete="country-name" placeholder="e.g. Germany, UAE, Brazil"></div>
-<div class="field"><label for="interest">Product interest <i>*</i></label><select id="interest" name="interest" required><option value="">Select a product line</option>{opts}<option value="Multiple products / custom order">Multiple products / custom order</option></select></div>
-<div class="field full"><label for="message">Your requirements <i>*</i></label><textarea id="message" name="message" required placeholder="Model numbers, quantity, voltage / plug, logo or packaging needs, target delivery date…"></textarea></div>
+<div class="field"><label for="interest">Fixture type <i>*</i></label><select id="interest" name="interest" required><option value="">Select a fixture type</option>{opts}<option value="Multiple fixtures / full washroom package">Multiple fixtures / full washroom package</option></select></div>
+<div class="field full"><label for="message">Your requirements <i>*</i></label><textarea id="message" name="message" required placeholder="Model numbers, quantity, voltage / plug, finish or mounting needs, target delivery date…"></textarea></div>
 <div class="tpl-form-foot"><button class="tpl-btn-solid" type="submit">Send Inquiry</button><small>Your details are used only to answer this inquiry.</small></div>
 <div class="tpl-form-status" role="status" aria-live="polite"></div>
 </form>
 </div>
 </div></div></section>
 
-{request_bar('Please leave your request !', 'MESSAGE')}'''
-    write('contact.html', page('Contact Us — Request a Quote | Wiyi Sanitary Ware',
+{request_bar('Have a fixture list to quote?', 'SEND SPEC')}'''
+    write('contact.html', page('Contact Us — Washroom Project Specification & Quotation | Wiyi',
       body, 'contact', bg='bg-contact', canonical=BASE + '/contact.html'))
 
 # --------------------------------------------------------------------------

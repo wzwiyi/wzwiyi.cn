@@ -1,8 +1,8 @@
 ---
-title: "Automatic Sensor Faucet for Commercial Washrooms: A Buyer’s Guide"
+title: "Specifying Touchless Basin Faucets for Commercial Restrooms"
 date: 2026-09-10
-category: Sensor Faucets
-description: "Practical buyer guide from the Wiyi factory team."
+category: Washroom Specification
+description: "Water savings, sensor range and power options to check when selecting faucets for an office, healthcare or airport fit-out."
 cover: /assets/img/products/commercial-infrared-sensor-faucet-touchless-automatic-basin-tap-chrome-brass-ceramic-cartridge.jpg
 draft: false
 ---

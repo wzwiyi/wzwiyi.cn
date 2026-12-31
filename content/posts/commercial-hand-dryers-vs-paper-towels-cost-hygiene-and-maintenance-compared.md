@@ -1,8 +1,8 @@
 ---
-title: "Commercial Hand Dryers vs. Paper Towels: Cost, Hygiene, and Maintenance Compared"
+title: "Hand Dryers vs Paper Towels in Public Washrooms: Running Cost & Hygiene"
 date: 2026-09-02
-category: Hand Dryers
-description: "Practical buyer guide from the Wiyi factory team."
+category: Facility Planning
+description: "A facility manager's comparison of running cost, restocking labour and hygiene across high-traffic restrooms."
 cover: /assets/img/products/f-826-hand-dryer.jpg
 draft: false
 ---

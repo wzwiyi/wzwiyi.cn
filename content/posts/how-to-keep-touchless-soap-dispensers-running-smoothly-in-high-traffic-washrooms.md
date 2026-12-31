@@ -1,8 +1,8 @@
 ---
-title: "How to Keep Touchless Soap Dispensers Running Smoothly in High-Traffic Washrooms"
+title: "Keeping Touchless Soap Dispensers Reliable in Busy Restrooms"
 date: 2026-09-12
-category: Soap Dispensers
-description: "Practical buyer guide from the Wiyi factory team."
+category: Maintenance
+description: "Matching soap viscosity, battery life and refill routines to high-traffic washroom demand."
 cover: /assets/img/products/wy-068-soap-dispenser.jpg
 draft: false
 ---

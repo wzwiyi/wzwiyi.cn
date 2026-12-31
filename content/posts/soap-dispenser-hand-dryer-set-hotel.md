@@ -1,13 +1,13 @@
 ---
-title: "Soap Dispenser + Hand Dryer Sets for Hotels: How to Pair Them Right"
+title: "Coordinating Soap Dispensers and Hand Dryers in Hotel Washrooms"
 date: 2026-09-06
-category: Hotel Projects
-description: "Practical buyer guide from the Wiyi factory team."
+category: Hospitality Fixtures
+description: "How to match finish, placement and refill capacity so a washroom works as one coordinated set."
 cover: /assets/img/products/wy-068-soap-dispenser.jpg
 draft: false
 ---
 
-Washrooms fail on coordination, not on individual products. The dispenser empties twice as fast as housekeeping’s schedule assumes; the hand dryer hangs where the soap splashes into its air inlet; the brushed steel dispenser sits next to a white plastic dryer from a different catalog. Specifying the washroom as a set fixes all three problems — and buying the set from one factory cuts freight, warranty and finish-matching issues to zero.
+Washrooms fail on coordination, not on individual products. The dispenser empties twice as fast as housekeeping’s schedule assumes; the hand dryer hangs where the soap splashes into its air inlet; the brushed steel dispenser sits next to a white plastic dryer from a different catalog. Specifying the washroom as a set fixes all three problems — and buying the set from one supplier cuts freight, warranty and finish-matching issues to zero.
 
 Here’s how we pair them on real hotel projects.
 
